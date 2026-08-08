@@ -1,2 +1,2 @@
 FROM traccar/traccar:latest
-EXPOSE 443
+EXPOSE 8082
